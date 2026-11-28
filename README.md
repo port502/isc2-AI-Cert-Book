@@ -26,6 +26,19 @@ That is a lot of ground to cover in a few weeks. The outline spans six domains a
 | Chapter 7 | Flashcards (table format) |
 | Chapter 8 | Two full-length practice exams: the first is gentler, and the second is pitched at the level of a CISSP exam |
 
+
+## Feedback and corrections
+
+Found an error, an unclear explanation, or a weak practice question? Please [open an issue](../../issues/new/choose).
+
+When you report something, include:
+- The chapter and section (for example, "Chapter 3, Domain 2.1")
+- What is wrong or unclear
+- Your suggested fix, if you have one
+
+Please do not post any real exam content. This guide is built only from the public exam outline and public frameworks, and I want to keep it that way.
+
+
 ## License
 
 This work is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full text is in the [LICENSE](LICENSE) file.
