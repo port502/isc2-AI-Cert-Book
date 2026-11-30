@@ -1,8 +1,9 @@
 # isc2-AI-Cert-Book
 
-**Unofficial Study Guide: ISC2 AI Security Certification Pilot Exam**
+**[Unofficial Study Guide: ISC2 AI Security Certification Pilot Exam](https://github.com/port502/isc2-AI-Cert-Book/blob/main/ISC2_AI_Cert_Unofficial_Book.pdf)**
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+
 
 ## Why this guide exists
 
