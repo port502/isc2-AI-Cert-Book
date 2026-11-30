@@ -1,6 +1,6 @@
 # isc2-AI-Cert-Book
 
-**[Unofficial Study Guide: ISC2 AI Security Certification Pilot Exam](https://github.com/port502/isc2-AI-Cert-Book/blob/main/ISC2_AI_Cert_Unofficial_Book.pdf)**
+
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -17,6 +17,12 @@ That is a lot of ground to cover in a few weeks. The outline spans six domains a
 - **It is unofficial.** It is not affiliated with, endorsed by, or reviewed by ISC2. The official exam outline remains the authority on what the exam covers.
 - **It contains no exam content.** It was written and published before I sat the exam, using only the public exam outline and the public frameworks that the outline names. Every practice question is original.
 - **It is a study aid.** It does not replace hands-on experience or the suggested references. It helps you organize both.
+
+## Book:
+
+**[Unofficial Study Guide: ISC2 AI Security Certification Pilot Exam](https://github.com/port502/isc2-AI-Cert-Book/blob/main/ISC2_AI_Cert_Unofficial_Book.pdf)**
+
+
 
 ## How the guide is organized
 
