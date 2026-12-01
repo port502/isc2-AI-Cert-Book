@@ -55,3 +55,5 @@ This work is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/
 ## Disclaimer
 
 This is an independent, unofficial study aid. ISC2 and related marks belong to their respective owners. This guide is not affiliated with, endorsed by, or reviewed by ISC2.
+
+Vijayamurugan P
